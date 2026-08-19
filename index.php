@@ -1,0 +1,1 @@
+<?php echo "Classroom System is running!"; ?>
